@@ -1,24 +1,31 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import ToDoComponent from "./ToDO/ToDoComponent";
+import { useState } from "react";
+import { ToDoContext } from "./context/todocontext";
+import { v4 as uuidv4 } from "uuid";
 
+const initialtodo = [
+  {
+    id: uuidv4(),
+    title: "Task 1",
+    details: "Details of Task 1 ",
+    isCompleted: false,
+  },
+  {
+    id: uuidv4(),
+    title: "Task 2",
+    details: "Details of Task 2",
+    isCompleted: false,
+  },
+];
 function App() {
+  const [todoos, settodoos] = useState(initialtodo);
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <ToDoContext.Provider value={{ todoos, settodoos }}>
+      <div style={{ height: "100vh", backgroundColor: "rgb(0, 3, 37)" }}>
+        <ToDoComponent />
+      </div>
+    </ToDoContext.Provider>
   );
 }
 

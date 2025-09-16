@@ -1,5 +1,6 @@
 .App {
   text-align: center;
+  box-sizing: border-box;
 }
 
 .App-logo {
@@ -9,7 +10,7 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+    animation: App-logo-spin infinite 10s linear;
   }
 }
 
@@ -35,4 +36,37 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+
+/* custom fonts */
+@font-face {
+  font-family: Robotoo ;
+  src: url("/public/fonts/Roboto-Regular.ttf");
+  font-weight: normal;
+
+}
+@font-face {
+  font-family: Robotoo ;
+  src: url("/public/fonts/Roboto-BlackItalic.ttf");
+  font-weight: 600;
+}
+@font-face {
+  font-family: Robotoo ;
+  src: url("/public/fonts/Roboto-Black.ttf");
+  font-weight: 900;
+}
+@font-face {
+  font-family: Robotoo ;
+  src: url("/public/fonts/Roboto-Light.ttf");
+  font-weight: 200;
+}
+@font-face {
+  font-family: Robotoo ;
+  src: url("/public/fonts/Roboto_Condensed-Bold.ttf");
+  font-weight: bold;
+}@font-face {
+  font-family: Robotoo ;
+  src: url("/public/fonts/Roboto_Condensed-BoldItalic.ttf");
+  font-weight: bolder;
 }
