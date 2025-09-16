@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/To-Do/static/css/main.2b02d37b.css",
+    "main.js": "/To-Do/static/js/main.b82af822.js",
+    "static/js/453.63d1e0a2.chunk.js": "/To-Do/static/js/453.63d1e0a2.chunk.js",
+    "static/media/Roboto-BlackItalic.ttf": "/To-Do/static/media/Roboto-BlackItalic.1cb8e1132609209853de.ttf",
+    "static/media/Roboto_Condensed-BoldItalic.ttf": "/To-Do/static/media/Roboto_Condensed-BoldItalic.60b388bca3f166414cac.ttf",
+    "static/media/Roboto-Black.ttf": "/To-Do/static/media/Roboto-Black.b1cacdcefbeb5ff74e75.ttf",
+    "static/media/Roboto_Condensed-Bold.ttf": "/To-Do/static/media/Roboto_Condensed-Bold.1682cc1019a16af4bd06.ttf",
+    "static/media/Roboto-Light.ttf": "/To-Do/static/media/Roboto-Light.8f977c8591803dd0978f.ttf",
+    "static/media/Roboto-Regular.ttf": "/To-Do/static/media/Roboto-Regular.5dd918926d41224c8142.ttf",
+    "index.html": "/To-Do/index.html",
+    "main.2b02d37b.css.map": "/To-Do/static/css/main.2b02d37b.css.map",
+    "main.b82af822.js.map": "/To-Do/static/js/main.b82af822.js.map",
+    "453.63d1e0a2.chunk.js.map": "/To-Do/static/js/453.63d1e0a2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2b02d37b.css",
+    "static/js/main.b82af822.js"
+  ]
+}
